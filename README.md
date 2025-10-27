@@ -55,6 +55,22 @@ The application analyzes FMCG retail data with the following key dimensions:
 - Node.js 16+
 - npm or yarn
 
+### Quick Start (Recommended)
+```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/interactive-eda-application.git
+cd interactive-eda-application
+
+# Start both servers automatically
+./start.sh  # Unix/Mac
+# or
+start.bat   # Windows
+```
+
+**Access the application:**
+- Frontend: http://localhost:3009
+- Backend API: http://localhost:8000
+
 ### Backend Setup
 
 1. **Navigate to backend directory**:
