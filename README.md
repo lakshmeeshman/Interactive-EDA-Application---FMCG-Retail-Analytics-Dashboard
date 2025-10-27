@@ -58,8 +58,8 @@ The application analyzes FMCG retail data with the following key dimensions:
 ### Quick Start (Recommended)
 ```bash
 # Clone the repository
-git clone https://github.com/YOUR_USERNAME/interactive-eda-application.git
-cd interactive-eda-application
+git clone https://github.com/lakshmeeshman/Interactive-EDA-Application---FMCG-Retail-Analytics-Dashboard.git
+cd Interactive-EDA-Application---FMCG-Retail-Analytics-Dashboard
 
 # Start both servers automatically
 ./start.sh  # Unix/Mac
